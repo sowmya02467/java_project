@@ -100,14 +100,98 @@ static double multiply(double a, double b){
 // 4. Arguments must match the parameter types.
 // 5. Constructor executes automatically when an object is created.
 
-Methods(String name, int age , String course){
-    System.out.println(name);
-     System.out.println(age);
-      System.out.println(course);
+// Methods(String name, int age , String course){
+//     System.out.println(name);
+//      System.out.println(age);
+//       System.out.println(course);
 
-}
+// }
+// Constructor Overloading in Java
+// 1. What is Constructor Overloading?
+// Constructor overloading means creating multiple constructors in the same class with different parameters.
+
+// Just like Method Overloading, but here we overload constructors.
+
+
+// Methods(String name){
+//     System.out.println(name);
+// }
+// Methods(String name, int age){
+//         System.out.println(name);
+//             System.out.println(age);
+// }
+
+// this Keyword in Java
+// 1. What is this?
+// The this keyword refers to the current object.
+
+// String name;
+// int age;
+// Methods(String name, int age){
+//     this.name = name; // this.name = instance variable belonging to the current object
+//     this.age = age;
+// }
+
+
+
+//Constructor Chaining using this()
+// 1. What is Constructor Chaining?
+// Constructor chaining means calling one constructor from another constructor in the same class.
+
+// Methods() {
+//         this("Sowmya");
+//         System.out.println("Default constructor");
+//     }
+
+//     Methods(String name) {
+//         System.out.println(name);
+//     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
  public static void main(String[] args){
+
+//constructor channing with this 
+   Methods s1 = new Methods();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // greet();
 // welcome();
 
@@ -132,8 +216,15 @@ Methods(String name, int age , String course){
 
 //constructors
 
-Methods m1 = new Methods("lipika" , 25, "sql");
-Methods m2 = new Methods("architha", 24, "AI");
+// Methods m1 = new Methods("lipika");
+
+//this method
+// Methods e1 = new Methods("architha", 24);
+// System.out.println(e1.name);
+// System.out.println(e1.age);
+
+
+//constructor chaining 
 
     }
 }
