@@ -1,3 +1,5 @@
+
+
 class Exception{
 
     // this we will learn in exception okay 
@@ -18,6 +20,11 @@ class Exception{
 // Topic 1: What is an Exception?
 // An exception is an unexpected problem that occurs while a program is running and interrupts its normal execution.
 
+
+//the below concept is Throws in exceptions code okay
+    static void checkFile() throws IOException {
+        System.out.println("Checking file...");
+    }
 
     public static void main(String[] args){
         //  int balance = 10000;
@@ -151,17 +158,36 @@ class Exception{
 // In simple words, instead of waiting for Java to generate an exception, we can generate one ourselves.
 //its same like in javascript findOne, throw auth error like that in same java okay
 
-        int balance = 10000;
-        int withdraw = 15000;
+        // int balance = 10000;
+        // int withdraw = 15000;
 
-        if (withdraw > balance) {
-            throw new RuntimeException("Insufficient balance");
-        }
+        // if (withdraw > balance) {
+        //     throw new RuntimeException("Insufficient balance");
+        // }
 
-        balance = balance - withdraw;
+        // balance = balance - withdraw;
 
-        System.out.println("Remaining balance: " + balance);
+        // System.out.println("Remaining balance: " + balance);
 
+//topic is throws okay 
+// 2. ఇప్పుడు throws అంటే ఏమిటి?
+// ముందుగా ఒక చిన్న విషయం గుర్తుపెట్టుకో:
+
+// throws అంటే ఈ method లో Exception వచ్చే అవకాశం ఉంది. ఆ Exception ని handle చేయాల్సిన బాధ్యత method ని call చేసే వ్యక్తికి ఉంటుంది అని ముందుగానే చెప్పడం.
+
+// అంటే throws Exception ని handle చేయదు. Exception వచ్చే అవకాశం ఉందని declare చేస్తుంది.
+// example 
+    //  try {
+    //         checkFile();
+    //     }
+    //     catch (IOException e) {
+    //         System.out.println("Exception handled");
+    //     }
+
+// గుర్తుపెట్టుకో:
+// - throws = Exception రావచ్చు అని ముందుగానే ప్రకటించడం.
+// - throw = Exception ని నిజంగా విసరడం.
+// - catch = వచ్చిన Exception ని handle చేయడం.
 
     }
 }
